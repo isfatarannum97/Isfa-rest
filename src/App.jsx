@@ -189,10 +189,10 @@ const USPS = [
 ];
 
 const TESTIMONIALS = [
-  { name: "Chef Ranveer Brar", role: "Celebrity Chef & Food Author, India", quote: "ZAMZAM doesn't just plate food — it plates memory. Every bite pulled me into a grandmother's kitchen and a king's court simultaneously. India's absolute finest.", stars: 5 },
-  { name: "Niveditha Krishnan", role: "Food Vlogger · 4.2M Subscribers", quote: "I've reviewed 300 restaurants across South India and nothing — absolutely nothing — comes close to the Ghee Roast here. Worth every rupee and every mile.", stars: 5 },
-  { name: "Ashwin Rajagopalan", role: "Culinary Editor, Food & Travel India", quote: "Three visits. Three standing ovations. ZAMZAM is not a restaurant — it is a living, breathing archive of South India's most glorious culinary traditions.", stars: 5 },
-  { name: "Lakshmi Nair", role: "YouTube Chef & Food Influencer", quote: "When I tasted the Mysore Silk Payasam, I genuinely wept. Chef Suresh has done something miraculous here — pure poetry in a bowl.", stars: 5 },
+  { name: "Isfa Tarannum", role: "Celebrity Chef & Food Author, India", quote: "ZAMZAM doesn't just plate food — it plates memory. Every bite pulled me into a grandmother's kitchen and a king's court simultaneously. India's absolute finest.", stars: 5 },
+  { name: "Shifa Tarannum", role: "Food Vlogger · 4.2M Subscribers", quote: "I've reviewed 300 restaurants across South India and nothing — absolutely nothing — comes close to the Ghee Roast here. Worth every rupee and every mile.", stars: 5 },
+  { name: "Riya Tarannum", role: "Culinary Editor, Food & Travel India", quote: "Three visits. Three standing ovations. ZAMZAM is not a restaurant — it is a living, breathing archive of South India's most glorious culinary traditions.", stars: 5 },
+  { name: "Mahammad Rayan", role: "YouTube Chef & Food Influencer", quote: "When I tasted the Mysore Silk Payasam, I genuinely wept. Chef Suresh has done something miraculous here — pure poetry in a bowl.", stars: 5 },
 ];
 
 const SERVICES = [
